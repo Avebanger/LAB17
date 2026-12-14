@@ -9,7 +9,7 @@
 
 lab-dynamic-arrays/
 
-├── src/
+├── LAB17/
 
 │   ├── arrays.h
 
